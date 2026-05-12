@@ -4,3 +4,4 @@ config.local.properties
 .idea/
 *.iml
 *.log
+dependency-reduced-pom.xml

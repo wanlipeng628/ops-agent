@@ -1,0 +1,11 @@
+# 本地配置，填入真实 API Key，此文件不提交 git
+llm.api.key=your-api-key-here
+llm.base.url=https://api.openai.com/v1
+llm.model=gpt-4o-mini
+# Git Bash路径（Windows），改为你实际的路径
+git.bash.path=C:\\Program Files\\Git\\bin\\bash.exe
+# Agent配置
+agent.max.loops=20
+agent.shell.timeout=120
+agent.output.max.length=30000
+safety.confirm.dangerous=false
