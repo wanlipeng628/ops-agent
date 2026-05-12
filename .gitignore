@@ -1,0 +1,6 @@
+target/
+*.class
+config.local.properties
+.idea/
+*.iml
+*.log
